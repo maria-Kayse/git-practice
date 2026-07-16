@@ -10,4 +10,3 @@ This repository is for learning Git and GitHub.
 
 ## Purpose
 Practice version control and manage project changes.
-Practice version control and manage project changes
