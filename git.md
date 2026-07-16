@@ -7,7 +7,7 @@ This repository is for learning Git and GitHub.
 - Adding and committing files
 - Viewing history
 - Branching
-Branching
+
 
 ## Purpose
 Practice version control and manage project changes
