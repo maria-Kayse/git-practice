@@ -14,7 +14,7 @@ def add_student(name, age, department):
 
 def show_students():
     if len(students) == 0:
-        print("No students found.")
+        print("No students found."
     else:
         print("\nStudent List:")
         for student in students:
