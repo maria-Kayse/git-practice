@@ -4,3 +4,4 @@ Git Practice Tasks
 [x] Add files
 [x] Commit changes
 [ ] Create branch
+[ ] Push to GitHub
