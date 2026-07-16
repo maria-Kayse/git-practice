@@ -10,4 +10,4 @@ This repository is for learning Git and GitHub.
 Branching
 
 ## Purpose
-Practice version control and manage project changes.
+Practice version control and manage project changes
