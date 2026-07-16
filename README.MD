@@ -12,8 +12,9 @@ This repository is created to practice Git and GitHub commands.
 - git checkout
 - git merge
 - git push
-- git pull
+-
 
 ## Purpose
 waan kufrxsnahay ian sifican uga prctis gareynayo repo 
 The purpose of this repository is to learn version control using Git and GitHub.
+<p>I am learning Git and GitHub.</p>
