@@ -11,5 +11,3 @@ Branching
 
 ## Purpose
 Practice version control and manage project changes.
-[ ] Push to GitHub
-Adding and committing file
