@@ -18,4 +18,3 @@ I am practicing the following Git commands:
 Git helps developers track changes, collaborate with teams, and manage project versions efficiently.
 git is a power full
 This is a sample text file created for learning Git.
-I am practicing the following Git commands:
