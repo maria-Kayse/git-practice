@@ -3,7 +3,7 @@ Git Practice Notes
 Git is a version control system used to track changes in files and projects.
 
 Basic Git Commands:
-
+git init
 1. git init
    - Create a new Git repository.
 
