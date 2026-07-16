@@ -1,1 +1,18 @@
-1 
+Git Practice
+
+Name: Maryan Ahmed Warsame
+Course: Git and GitHub
+Date: July 2026
+
+This is a sample text file created for learning Git.
+I am practicing the following Git commands:
+
+- git init
+- git status
+- git add .
+- git commit -m "Initial commit"
+- git branch -M main
+-git diff
+- git push -u origin main
+
+Git helps developers track changes, collaborate with teams, and manage project versions efficiently.
