@@ -1,0 +1,27 @@
+Git Practice Notes
+
+Git is a version control system used to track changes in files and projects.
+
+Basic Git Commands:
+
+1. git init
+   - Create a new Git repository.
+
+2. git status
+   - Check file changes.
+
+3. git add .
+   - Add files to staging area.
+
+4. git commit -m "message"
+   - Save changes with a message.
+    Save changes with a message.
+
+5. git log
+   - View commit history.
+
+6. git push
+   - Upload changes to GitHub.
+
+Purpose:
+Learn how to manage projects and track changes using Git.
