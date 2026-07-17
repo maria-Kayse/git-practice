@@ -23,8 +23,6 @@ git init
 5. git log
    - View commit history.
 
-6. git push
-   - Upload changes to GitHub.
 
 Purpose:
 Learn how to manage projects and track changes using Git.
