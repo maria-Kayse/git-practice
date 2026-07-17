@@ -16,5 +16,5 @@ I am practicing the following Git commands:
 - git push -u origin main
 
 Git helps developers track changes, collaborate with teams, and manage project versions efficiently.
-git is a power full
+
 This is a sample text file created for learning Git.
