@@ -6,6 +6,9 @@ Basic Git Commands:
 git init
 1. git init
    - Create a new Git repository.
+   git init
+1. git init
+   - Create a new Git repository.
 
 2. git status
    - Check file changes
