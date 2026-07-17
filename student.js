@@ -26,7 +26,7 @@ def show_students():
 
 def search_student(name):
     for student in students:
-        if student["name"].lower() == name.lower():
+        if student["name"].lower() == name.lower()
             print("Student found:")
             print(student)
             return
