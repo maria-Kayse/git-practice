@@ -1,6 +1,5 @@
 Git Practice
 
-Name: Maryan Ahmed Warsame
 Course: Git and GitHub
 Date: July 2026
 
