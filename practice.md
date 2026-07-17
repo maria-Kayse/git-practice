@@ -12,7 +12,7 @@ This repository is for learning Git and GitHub.
 - Git initialization
 - Adding and committing files
 - Viewing history
-- Branching
+
 
 
 
