@@ -1,6 +1,6 @@
 # Simple Python Practice
 
-Name = "Maryan"
+Name = "maria "
 id = 12345
 age = 25
 country = "Somalia"
