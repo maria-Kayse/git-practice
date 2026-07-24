@@ -16,4 +16,5 @@ I am practicing the following Git commands:
 
 Git helps developers track changes, collaborate with teams, and manage project versions efficiently.
 
-This is a sample text file created for learning git  
+This is a sample text file created for learning git    
+git barshadisa waa cool 

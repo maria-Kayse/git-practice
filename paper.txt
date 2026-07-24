@@ -26,3 +26,4 @@ git init
 
 Purpose:
 Learn how to manage projects and track changes using Git.
+Learn how to manage projects and track changes using Git.
