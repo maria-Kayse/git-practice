@@ -6,3 +6,5 @@ Git Practice Tasks
 [x] Commit changes
 [ ] Create branch
 [ ] Push to GitHub
+   pull 
+   marge
