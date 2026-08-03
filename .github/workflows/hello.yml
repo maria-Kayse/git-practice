@@ -1,0 +1,16 @@
+name: Hello GitHub Actions
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  greet:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository code
+        uses: actions/checkout@v4
+
+      - name: Greet student and count files
+        run: |
+          echo "Hello ${{ vars.STUDENT_NAME }}, your files count are $(ls | wc -l)"
